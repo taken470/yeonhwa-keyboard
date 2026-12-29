@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apk": "https://raw.githubusercontent.com/taken470/yeonhwa-keyboard/main/yeonhwa-keyboard.apk",
-  "notes": "무음 모드에서도 타자 진동이 오도록 수정"
+  "notes": "자동 완성: 기본 사전 단어 추천, 다음 단어 예측, 자주 쓰는 문장 이어쓰기"
 }
